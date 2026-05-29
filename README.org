@@ -1,0 +1,19 @@
+* Overview
+
+Over-Engineered TODO app in Common Lisp for the command line
+for both issue-tracking in projects and for general life tasks and long-term goals
+
+* Features I want
+
+daily re-occuring todos for daily life
+
+status,tag,project,description etc. (inside defstruct)
+
+fuzzy search, scope by group or tag.
+infinite scrolling list in less or something else that you can view
+recording of metadata like how long task took, deprecated tasks,
+completed tasks in a statistics file
+
+probably need to use json as well
+probably should use jsonl or csv as that would be easiest
+
